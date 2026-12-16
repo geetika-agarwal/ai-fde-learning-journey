@@ -4,7 +4,7 @@ class Person:
         self.lname = lname
 
     def printname(self):
-        print(self.fname , self.lname)
+        return (self.fname , self.lname)
 
 # To inherit the Person class, send it as parameter to the child class
 class Student(Person):

@@ -2,10 +2,11 @@ class Employee:
     def __init__(self, name, role, skills):
         self.name = name
         self.role = role
-        self.__skills = skills
+        self.__skills = list(skills)
 
     def add_skill(self, skill):
-        self.__skills.append(skill)
+        if skill not in self.__skills:
+            self.__skills.append(skill)
 
     def display_details(self):
         print(f"{self.name} - {self.role} has the skills: {self.__skills}")
