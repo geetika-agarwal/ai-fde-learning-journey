@@ -73,10 +73,10 @@ employee_list = [
 with open('employees.json', 'w') as file:
     json.dump(employee_list, file, indent=4)
 
-with open('employees.json', 'r') as file:
-    try:
-        employee_list = json.load(file)
-        for employee in employee_list:
+try:
+    with open('employees.json', 'r') as file:
+        data = json.load(file)
+        for employee in data:
             print(f"Name: {employee['name']}, Role: {employee['role']}, Skills: {', '.join(employee['skills'])}")
-    except FileNotFoundError:
-        print("The file 'employees.json' does not exist.")
+except FileNotFoundError:
+    print("The file 'employees.json' does not exist.")
