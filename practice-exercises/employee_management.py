@@ -17,6 +17,13 @@ class Employee:
     def unique_skill_count(self):
         return (len(set(self.__skills)))
 
+    def to_dict(self):
+        return {
+            "name": self.name,
+            "role": self.role,
+            "skills": self.__skills.copy()
+        }
+
 employee = Employee(
     "Alex",
     "Backend Developer",
