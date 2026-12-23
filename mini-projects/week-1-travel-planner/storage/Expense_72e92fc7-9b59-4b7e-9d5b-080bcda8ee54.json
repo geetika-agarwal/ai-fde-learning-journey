@@ -1,0 +1,18 @@
+[
+    {
+        "plan_id": "72e92fc7-9b59-4b7e-9d5b-080bcda8ee54",
+        "expense_id": "d148842e-5195-4552-974d-c2039c709ecd",
+        "category": "Activity",
+        "description": "looking around",
+        "amount": 100.0,
+        "date": "2027-10-20 00:00:00"
+    },
+    {
+        "plan_id": "72e92fc7-9b59-4b7e-9d5b-080bcda8ee54",
+        "expense_id": "d148842e-5195-4552-974d-c2039c709ecd",
+        "category": "Activity",
+        "description": "looking around",
+        "amount": 100.0,
+        "date": "2027-10-20 00:00:00"
+    }
+]

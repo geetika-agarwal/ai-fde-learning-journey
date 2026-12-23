@@ -1,0 +1,20 @@
+[
+    {
+        "plan_id": "72e92fc7-9b59-4b7e-9d5b-080bcda8ee54",
+        "day_number": 1,
+        "date": "2027-10-20 00:00:00",
+        "location": "india gate",
+        "activities": [
+            {
+                "name": "sight seeing",
+                "description": "looking around",
+                "estimated_cost": 100.0
+            },
+            {
+                "name": "photography",
+                "description": "clicking pics",
+                "estimated_cost": 20.0
+            }
+        ]
+    }
+]

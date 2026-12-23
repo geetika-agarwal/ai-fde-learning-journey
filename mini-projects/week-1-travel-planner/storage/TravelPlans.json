@@ -1,0 +1,32 @@
+[
+    {
+        "plan_id": "06a03264-62ea-48db-a87d-b4e06f1c5be9",
+        "trip_name": "Mumbai Trip",
+        "destination": "Mumbai",
+        "start_date": "2026-12-12 00:00:00",
+        "end_date": "2026-12-18 00:00:00",
+        "total_budget": 10000.0,
+        "currency": "INR",
+        "total_number_of_days": 6
+    },
+    {
+        "plan_id": "72e92fc7-9b59-4b7e-9d5b-080bcda8ee54",
+        "trip_name": "Delhi Trip",
+        "destination": "Delhi",
+        "start_date": "2027-10-19 00:00:00",
+        "end_date": "2027-11-01 00:00:00",
+        "total_budget": 100000.0,
+        "currency": "INR",
+        "total_number_of_days": 13
+    },
+    {
+        "plan_id": "4aa8e7ef-0c48-431f-89e5-4e2287bc6da3",
+        "trip_name": "Mumbai Trip",
+        "destination": "Mumbai",
+        "start_date": "2026-10-12 00:00:00",
+        "end_date": "2026-10-20 00:00:00",
+        "total_budget": 1000.0,
+        "currency": "INR",
+        "total_number_of_days": 8
+    }
+]
